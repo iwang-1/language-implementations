@@ -1,5 +1,7 @@
 # language-implementations
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 Small language implementations in OCaml. The garbage collector simulator has its own repo: [gc-simulator](https://github.com/iwang-1/gc-simulator).
 
 | Directory | What it is |
